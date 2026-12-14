@@ -1,0 +1,17 @@
+[project]
+name = "ex0"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "gislanto",email = "gislanto@student.42luanda.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas (>=2.3.3)",
+    "numpy (>=1.26.4)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
