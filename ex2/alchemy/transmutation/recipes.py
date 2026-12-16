@@ -4,6 +4,7 @@ from alchemy.potions import strength_potion
 from alchemy.elements import create_air
 from elements import create_fire
 
+
 def lead_to_gold() -> str:
     s = "Recipe Transmuting Lead To Gold: brew "
     p = create_air()

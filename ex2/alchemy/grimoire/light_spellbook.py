@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 
-from alchemy.grimoire import validate_ingredients
+from alchemy.grimoire.light_validator import validate_ingredients
+
 
 def light_spell_allowed_ingredients() -> list:
     return ["earth", "air", "fire", "water"]
+
 
 def light_spell_record(name: str, ingred: str) -> str:
     val = validate_ingredients(ingred)

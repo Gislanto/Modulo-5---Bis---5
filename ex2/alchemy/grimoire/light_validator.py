@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 
-from alchemy.grimoire.light_spellbook import light_spell_allowed_ingredients
+from alchemy.grimoire import light_spellbook
 
-def validate_ingredients(ingred: str) -> str:
-    magic = light_spell_allowed_ingredients()
-    if any(item in ingred.lower() for item in magic):
-        return "VALID"
-    else:
-        return "INVALID"
+
+def validate_ingredients(ingredients: str) -> str:
+    allowed = light_spellbook.light_spell_allowed_ingredients()
+    found = any(item in ingredients.lower() for item in allowed)
+    status = "VALID" if found else "INVALID"
+    return f"{ingredients} - {status}"
