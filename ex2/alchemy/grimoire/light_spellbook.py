@@ -3,12 +3,12 @@
 from alchemy.grimoire.light_validator import validate_ingredients
 
 
-def light_spell_allowed_ingredients() -> list:
+def light_spell_allowed_ingredients() -> list[str]:
     return ["earth", "air", "fire", "water"]
 
 
 def light_spell_record(name: str, ingred: str) -> str:
-    val = validate_ingredients(ingred)
-    if val == "VALID":
-        return f"Spell Recorded: {name} - {val}"
-    return f"Spell Rejected: {name} - {val}"
+    result = validate_ingredients(ingred)
+    if result.endswith("- VALID"):
+        return f"Spell recorded: {name} ({result})"
+    return f"Spell rejected: {name} ({result})"

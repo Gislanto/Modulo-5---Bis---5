@@ -3,7 +3,7 @@
 from alchemy.grimoire.dark_validator import dark_validate_ingredients
 
 
-def dark_spell_allowed_ingredients() -> str:
+def dark_spell_allowed_ingredients() -> list[str]:
     return ["bats", "frogs", "arsenic", "eyeball"]
 
 
